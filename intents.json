@@ -1,0 +1,103 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "good afternoon",
+        "greetings",
+        "what's up",
+        "howdy",
+        "yo",
+        "sup"
+      ]
+    },
+    {
+      "tag": "create_note",
+      "patterns": [
+        "create a note",
+        "make a note",
+        "write a note",
+        "take a note",
+        "note this down",
+        "write this down",
+        "create note",
+        "make note",
+        "new note",
+        "add note"
+      ]
+    },
+    {
+      "tag": "add_todo",
+      "patterns": [
+        "add todo",
+        "add to do",
+        "new task",
+        "add task",
+        "create task",
+        "add to my list",
+        "put on my list",
+        "todo",
+        "add item",
+        "new todo",
+        "add to todo list"
+      ]
+    },
+    {
+      "tag": "show_todos",
+      "patterns": [
+        "show todos",
+        "show tasks",
+        "what's on my list",
+        "todo list",
+        "my tasks",
+        "list todos",
+        "show my todos",
+        "what tasks do i have",
+        "check my list",
+        "view todos",
+        "what are my todos",
+        "what are my tasks",
+        "read my todos",
+        "read my tasks",
+        "show my list",
+        "display todos",
+        "display tasks",
+        "list my todos",
+        "list my tasks",
+        "what's my list",
+        "what do i have to do",
+        "show to do list",
+        "show to-do list",
+        "read my to do list",
+        "read my to-do list",
+        "what are my to dos",
+        "what are my to-dos",
+        "show me my todos",
+        "tell me my todos",
+        "what's on my todo list",
+        "what's on my to do list"
+      ]
+    },
+    {
+      "tag": "exit",
+      "patterns": [
+        "goodbye",
+        "bye",
+        "exit",
+        "quit",
+        "stop",
+        "end",
+        "close",
+        "see you later",
+        "farewell",
+        "that's all",
+        "done"
+      ]
+    }
+  ]
+}
